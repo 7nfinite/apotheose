@@ -8,19 +8,13 @@
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:100vh;color:#1a1a1a}
 .hidden{display:none!important}
-
-/* ── LAYOUT ── */
 .screen{max-width:480px;margin:0 auto;background:#fff;min-height:100vh;display:flex;flex-direction:column;box-shadow:0 0 40px rgba(0,0,0,.12)}
-.admin-screen{max-width:780px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.12)}
-
-/* ── HEADER ── */
+.admin-screen{max-width:800px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.12)}
 .hdr{background:#1e3a5f;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;flex-shrink:0}
 .hdr-t{font-size:16px;font-weight:700;color:#fff}
 .hdr-s{font-size:11px;color:rgba(255,255,255,.6);margin-top:2px}
 .hdr-btn{background:rgba(255,255,255,.15);border:none;color:#fff;padding:6px 12px;border-radius:20px;font-size:12px;cursor:pointer;font-weight:500}
 .hdr-btn:hover{background:rgba(255,255,255,.25)}
-
-/* ── FORMS ── */
 .form-wrap{padding:32px 24px;flex:1;display:flex;flex-direction:column;gap:20px;justify-content:center}
 .form-title{font-size:20px;font-weight:700;color:#1e3a5f;margin-bottom:4px}
 .form-sub{font-size:13px;color:#888;line-height:1.5}
@@ -28,55 +22,41 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:1
 .field label{font-size:12px;font-weight:600;color:#666;letter-spacing:.04em;text-transform:uppercase}
 .field input,.field select{padding:11px 14px;border:1.5px solid #e0ddd6;border-radius:9px;font-size:14px;color:#1a1a1a;background:#fafaf8;outline:none;transition:.15s;font-family:inherit}
 .field input:focus,.field select:focus{border-color:#1e3a5f;background:#fff}
-.btn-primary{padding:13px;background:#1e3a5f;border:none;border-radius:10px;font-size:14px;font-weight:700;color:#fff;cursor:pointer;letter-spacing:.02em;transition:.15s;width:100%}
+.btn-primary{padding:13px;background:#1e3a5f;border:none;border-radius:10px;font-size:14px;font-weight:700;color:#fff;cursor:pointer;transition:.15s;width:100%}
 .btn-primary:hover{background:#163050}
+.btn-primary:disabled{opacity:.5;cursor:default}
 .btn-sec{padding:11px;background:transparent;border:1.5px solid #e0ddd6;border-radius:10px;font-size:13px;font-weight:600;color:#666;cursor:pointer;transition:.15s;width:100%}
 .btn-sec:hover{border-color:#1e3a5f;color:#1e3a5f}
 .link-btn{background:none;border:none;color:#1e3a5f;font-size:13px;cursor:pointer;text-decoration:underline;font-family:inherit}
 .or-line{display:flex;align-items:center;gap:10px;color:#ccc;font-size:12px}
 .or-line::before,.or-line::after{content:'';flex:1;height:1px;background:#e8e6e0}
-
-/* ── NAV ── */
 .nav{display:flex;background:#fff;border-top:1px solid #e8e6e0;flex-shrink:0}
 .nb{flex:1;padding:12px 0 10px;font-size:11px;border:none;background:none;cursor:pointer;color:#aaa;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px;border-top:2px solid transparent;transition:.15s}
 .nb.on{color:#1e3a5f;border-top-color:#1e3a5f}
 .nb-icon{font-size:19px;line-height:1}
-
-/* ── CONTENT AREA ── */
 .content{flex:1;overflow-y:auto;padding:16px}
 .page{display:none}
 .page.on{display:block}
 .sect-lbl{font-size:10px;font-weight:700;color:#aaa;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
-
-/* ── MENU ── */
 .cat-title{font-size:13px;font-weight:700;color:#1e3a5f;margin:16px 0 8px;padding-bottom:6px;border-bottom:2px solid #e8f0f8}
-.menu-item{display:flex;align-items:center;gap:12px;padding:12px;background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:10px;margin-bottom:8px;transition:.15s}
-.menu-item:hover{border-color:#ccc}
+.menu-item{display:flex;align-items:center;gap:12px;padding:12px;background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:10px;margin-bottom:8px}
 .menu-emoji{font-size:28px;width:44px;text-align:center;flex-shrink:0}
 .menu-info{flex:1}
 .menu-name{font-size:14px;font-weight:600;color:#1a1a1a}
-.menu-desc{font-size:12px;color:#aaa;margin-top:2px;line-height:1.4}
+.menu-desc{font-size:12px;color:#aaa;margin-top:2px}
 .menu-badge{font-size:10px;padding:2px 8px;border-radius:20px;font-weight:600;margin-top:4px;display:inline-block}
 .badge-ok{background:#e8f5ee;color:#2d7a4f}
 .badge-no{background:#fde8e8;color:#c0392b}
-.btn-add{background:#1e3a5f;border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:.15s}
-.btn-add:hover{background:#163050}
+.btn-add{background:#1e3a5f;border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center}
 .btn-add:disabled{background:#ccc;cursor:default}
-
-/* ── PANIER ── */
 .cart-item{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:9px;margin-bottom:8px}
-.cart-name{flex:1;font-size:13px;font-weight:600;color:#1a1a1a}
-.cart-note{font-size:11px;color:#aaa;margin-top:1px}
+.cart-name{flex:1;font-size:13px;font-weight:600}
 .qty-ctrl{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .qty-btn{background:#e8e6e0;border:none;width:26px;height:26px;border-radius:50%;font-size:15px;cursor:pointer;font-weight:700;color:#555;display:flex;align-items:center;justify-content:center}
-.qty-btn:hover{background:#d0cdc6}
-.qty-num{font-size:14px;font-weight:700;color:#1a1a1a;min-width:18px;text-align:center}
-.cart-total{background:#f0efe9;border-radius:10px;padding:14px;margin:12px 0}
-.cart-total-row{display:flex;justify-content:space-between;font-size:14px;font-weight:700;color:#1e3a5f}
+.qty-num{font-size:14px;font-weight:700;min-width:18px;text-align:center}
 .remark-box{width:100%;padding:10px;border:1.5px solid #e8e6e0;border-radius:9px;font-size:13px;font-family:inherit;resize:none;outline:none;background:#fafaf8;margin-bottom:10px}
 .remark-box:focus{border-color:#1e3a5f}
-
-/* ── SUIVI ── */
+.ibox{background:#f5f4f0;border-radius:8px;padding:12px 14px;font-size:13px;color:#666;margin-bottom:14px;line-height:1.5}
 .status-card{background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:10px;padding:14px;margin-bottom:10px}
 .status-hdr{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .status-id{font-size:13px;font-weight:700;color:#1e3a5f}
@@ -91,25 +71,13 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:1
 .step-lbl{font-size:9px;color:#aaa;font-weight:600}
 .step.done .step-lbl,.step.cur .step-lbl{color:#1e3a5f}
 .status-items{font-size:12px;color:#666;line-height:1.6}
-.badge-status{font-size:11px;padding:3px 10px;border-radius:20px;font-weight:600}
-.st-envoyee{background:#e8f0f8;color:#1e3a5f}
-.st-recue{background:#fff3cd;color:#856404}
-.st-prep{background:#fff3cd;color:#856404}
-.st-prete{background:#d4edda;color:#155724}
-.st-servie{background:#e8f5ee;color:#2d7a4f}
-.st-annulee{background:#fde8e8;color:#c0392b}
-
-/* ── PROFIL ── */
 .profil-card{background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:10px;padding:16px;margin-bottom:12px}
 .profil-avatar{width:56px;height:56px;border-radius:50%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;color:#fff;margin-bottom:12px}
-.profil-name{font-size:17px;font-weight:700;color:#1a1a1a}
-.profil-info{font-size:13px;color:#888;margin-top:2px}
 .info-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #f0efe9;font-size:13px}
 .info-row:last-child{border-bottom:none}
 .info-label{color:#888}
-.info-val{font-weight:600;color:#1a1a1a}
-
-/* ── ADMIN ── */
+.info-val{font-weight:600}
+/* ADMIN */
 .admin-hdr{background:#1e3a5f;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
 .admin-hdr-t{font-size:16px;font-weight:700;color:#fff}
 .admin-nav{display:flex;background:#fff;border-bottom:1px solid #e8e6e0;overflow-x:auto}
@@ -122,178 +90,147 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:1
 .stat-box{background:#f5f4f0;border-radius:10px;padding:14px;text-align:center}
 .stat-n{font-size:26px;font-weight:700;color:#1e3a5f}
 .stat-l{font-size:11px;color:#888;margin-top:4px}
+.live-dot{width:8px;height:8px;border-radius:50%;background:#2d7a4f;display:inline-block;margin-right:6px;animation:pulse 1.5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
 .order-card{background:#fff;border:1.5px solid #e8e6e0;border-radius:10px;padding:14px;margin-bottom:10px}
 .order-hdr{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px}
 .order-id{font-size:13px;font-weight:700;color:#1e3a5f}
 .order-meta{font-size:12px;color:#aaa;margin-top:2px}
 .order-items{font-size:13px;color:#444;background:#f5f4f0;border-radius:7px;padding:8px 10px;margin-bottom:8px;line-height:1.7}
-.order-note{font-size:12px;color:#888;font-style:italic;margin-bottom:8px}
 .order-actions{display:flex;gap:8px;flex-wrap:wrap}
-.action-btn{padding:6px 12px;border-radius:20px;border:1.5px solid;font-size:12px;font-weight:600;cursor:pointer;background:#fff;transition:.15s}
+.action-btn{padding:6px 12px;border-radius:20px;border:1.5px solid;font-size:12px;font-weight:600;cursor:pointer;background:#fff}
 .ab-prep{border-color:#f0ad00;color:#856404}
 .ab-prep:hover{background:#fff3cd}
 .ab-prete{border-color:#2d7a4f;color:#2d7a4f}
 .ab-prete:hover{background:#e8f5ee}
 .ab-servie{border-color:#1e3a5f;color:#1e3a5f}
 .ab-servie:hover{background:#e8f0f8}
-.ab-annulee{border-color:#c0392b;color:#c0392b}
-.ab-annulee:hover{background:#fde8e8}
-.table-grid-admin{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.ab-ann{border-color:#c0392b;color:#c0392b}
+.ab-ann:hover{background:#fde8e8}
+.badge-status{font-size:11px;padding:3px 10px;border-radius:20px;font-weight:600}
+.st-envoyee{background:#e8f0f8;color:#1e3a5f}
+.st-preparation{background:#fff3cd;color:#856404}
+.st-prete{background:#d4edda;color:#155724}
+.st-servie{background:#e8f5ee;color:#2d7a4f}
+.st-annulee{background:#fde8e8;color:#c0392b}
+.tgrid-admin{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
 .tbox{background:#fafaf8;border:1.5px solid #e8e6e0;border-radius:9px;padding:12px;text-align:center}
 .tbox.occupied{border-color:#1e3a5f;background:#e8f0f8}
-.tbox.full{border-color:#2d7a4f;background:#e8f5ee}
-.tbox-num{font-size:18px;font-weight:700;color:#1a1a1a}
-.tbox.occupied .tbox-num{color:#1e3a5f}
-.tbox.full .tbox-num{color:#2d7a4f}
+.tbox-num{font-size:18px;font-weight:700}
 .tbox-s{font-size:11px;color:#aaa;margin-top:3px}
 .plat-form{background:#f5f4f0;border-radius:10px;padding:16px;margin-bottom:16px}
 .plat-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .plat-row{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fff;border:1.5px solid #e8e6e0;border-radius:9px;margin-bottom:8px}
-.plat-emoji-admin{font-size:22px;width:32px;text-align:center}
-.plat-info-admin{flex:1}
-.plat-name-admin{font-size:14px;font-weight:600;color:#1a1a1a}
-.plat-cat-admin{font-size:12px;color:#aaa}
-.toggle-dispo{padding:5px 12px;border-radius:20px;border:none;font-size:12px;font-weight:600;cursor:pointer}
-.tog-on{background:#e8f5ee;color:#2d7a4f}
-.tog-off{background:#fde8e8;color:#c0392b}
-.del-plat{background:none;border:none;color:#c0392b;font-size:16px;cursor:pointer;padding:4px}
-
-/* ── TOAST ── */
-.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(16px);background:#1a1a1a;color:#fff;padding:10px 20px;border-radius:24px;font-size:13px;opacity:0;transition:.3s;white-space:nowrap;pointer-events:none;z-index:9999}
-.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
-
-/* ── MODAL ── */
+.plat-info-a{flex:1}
+.plat-name-a{font-size:14px;font-weight:600}
+.plat-cat-a{font-size:12px;color:#aaa}
+.tog-on{background:#e8f5ee;color:#2d7a4f;padding:5px 12px;border-radius:20px;border:none;font-size:12px;font-weight:600;cursor:pointer}
+.tog-off{background:#fde8e8;color:#c0392b;padding:5px 12px;border-radius:20px;border:none;font-size:12px;font-weight:600;cursor:pointer}
+.client-row{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fff;border:1.5px solid #e8e6e0;border-radius:9px;margin-bottom:8px}
 .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:999;padding:20px}
 .modal{background:#fff;border-radius:14px;padding:24px;width:100%;max-width:420px}
 .modal-title{font-size:16px;font-weight:700;color:#1e3a5f;margin-bottom:16px}
 .modal-btns{display:flex;gap:10px;margin-top:16px}
+.toast{position:fixed;bottom:80px;left:50%;transform:translateX(-50%) translateY(16px);background:#1a1a1a;color:#fff;padding:10px 20px;border-radius:24px;font-size:13px;opacity:0;transition:.3s;white-space:nowrap;pointer-events:none;z-index:9999}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.loader{text-align:center;padding:40px;color:#aaa;font-size:13px}
+.config-warning{background:#fff3cd;border:1.5px solid #f0ad00;border-radius:10px;padding:16px;margin:20px;font-size:13px;color:#856404;line-height:1.6}
+.config-warning strong{display:block;margin-bottom:6px;font-size:14px}
 </style>
 </head>
 <body>
 
-<!-- ══════════════ ÉCRAN CONNEXION ══════════════ -->
+<!-- ══ ÉCRAN CONNEXION ══ -->
 <div id="screen-login" class="screen">
   <div class="hdr">
     <div>
       <div class="hdr-t">Fête de l'Apothéose</div>
-      <div class="hdr-s">Bienvenue — repas offert par la grâce de Dieu</div>
+      <div class="hdr-s">Repas offert — à la grâce de Dieu</div>
     </div>
   </div>
   <div class="form-wrap">
     <div>
       <div class="form-title">Connexion</div>
-      <div class="form-sub">Entrez vos informations pour accéder à l'application</div>
+      <div class="form-sub">Entrez les informations reçues à l'accueil</div>
     </div>
     <div class="field">
       <label>Identifiant client</label>
-      <input id="login-id" type="text" placeholder="Ex : CLT025">
+      <input id="login-id" type="text" placeholder="Ex : CLT025" autocomplete="off">
     </div>
     <div class="field">
       <label>Numéro attribué</label>
       <input id="login-num" type="text" placeholder="Ex : 025">
     </div>
-    <button class="btn-primary" onclick="doLogin()">Se connecter</button>
+    <button class="btn-primary" id="btn-login" onclick="doLogin()">Se connecter</button>
     <div class="or-line">ou</div>
     <button class="btn-sec" onclick="showRegister()">S'inscrire pour la première fois</button>
     <button class="link-btn" onclick="goAdmin()">Accès administrateur →</button>
   </div>
 </div>
 
-<!-- ══════════════ ÉCRAN INSCRIPTION ══════════════ -->
+<!-- ══ ÉCRAN INSCRIPTION ══ -->
 <div id="screen-register" class="screen hidden">
   <div class="hdr">
-    <div>
-      <div class="hdr-t">Inscription</div>
-      <div class="hdr-s">Fête de l'Apothéose</div>
-    </div>
+    <div><div class="hdr-t">Inscription</div><div class="hdr-s">Fête de l'Apothéose</div></div>
     <button class="hdr-btn" onclick="showLogin()">Retour</button>
   </div>
   <div class="form-wrap">
     <div>
       <div class="form-title">Créer mon accès</div>
-      <div class="form-sub">Renseignez les informations qui vous ont été communiquées à l'accueil</div>
+      <div class="form-sub">Renseignez les informations communiquées à l'accueil</div>
     </div>
-    <div class="field">
-      <label>Identifiant client</label>
-      <input id="reg-id" type="text" placeholder="Ex : CLT025">
-    </div>
-    <div class="field">
-      <label>Numéro attribué</label>
-      <input id="reg-num" type="text" placeholder="Ex : 025">
-    </div>
+    <div class="field"><label>Identifiant client</label><input id="reg-id" type="text" placeholder="Ex : CLT025" autocomplete="off"></div>
+    <div class="field"><label>Numéro attribué</label><input id="reg-num" type="text" placeholder="Ex : 025"></div>
     <div class="field">
       <label>Numéro de table</label>
       <select id="reg-table">
         <option value="">— Choisir votre table —</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+        <option>6</option><option>7</option><option>8</option><option>9</option><option>10</option>
       </select>
     </div>
     <div class="field">
       <label>Numéro de siège</label>
       <select id="reg-seat">
         <option value="">— Choisir votre siège —</option>
-        <option value="1">Siège 1</option>
-        <option value="2">Siège 2</option>
-        <option value="3">Siège 3</option>
-        <option value="4">Siège 4</option>
+        <option value="1">Siège 1</option><option value="2">Siège 2</option>
+        <option value="3">Siège 3</option><option value="4">Siège 4</option>
       </select>
     </div>
-    <button class="btn-primary" onclick="doRegister()">Confirmer l'inscription</button>
+    <button class="btn-primary" id="btn-register" onclick="doRegister()">Confirmer l'inscription</button>
   </div>
 </div>
 
-<!-- ══════════════ APP CLIENT ══════════════ -->
+<!-- ══ APP CLIENT ══ -->
 <div id="screen-app" class="screen hidden">
   <div class="hdr">
-    <div>
-      <div class="hdr-t">Fête de l'Apothéose</div>
-      <div class="hdr-s" id="app-subtitle">Table — · Siège —</div>
-    </div>
+    <div><div class="hdr-t">Fête de l'Apothéose</div><div class="hdr-s" id="app-subtitle">—</div></div>
     <button class="hdr-btn" onclick="logout()">Déconnexion</button>
   </div>
   <div class="content">
-    <!-- PAGE MENU -->
-    <div id="page-menu" class="page on">
-      <div id="menu-container"></div>
-    </div>
-    <!-- PAGE PANIER -->
+    <div id="page-menu" class="page on"><div id="menu-container"><div class="loader">Chargement du menu…</div></div></div>
     <div id="page-panier" class="page">
       <p class="sect-lbl">Mon panier</p>
       <div id="cart-container"></div>
-      <div id="cart-empty" class="hidden" style="text-align:center;padding:40px;color:#ccc;font-size:13px">Votre panier est vide.<br>Ajoutez des plats depuis le menu.</div>
-      <textarea class="remark-box" id="remark-input" rows="2" placeholder="Remarques particulières (ex : sans piment, bien frais…)"></textarea>
+      <div id="cart-empty" class="hidden" style="text-align:center;padding:40px;color:#ccc;font-size:13px">Votre panier est vide.</div>
+      <textarea class="remark-box" id="remark-input" rows="2" placeholder="Remarques (sans piment, bien frais…)"></textarea>
       <button class="btn-primary" id="btn-valider" onclick="validerCommande()">Envoyer ma commande</button>
     </div>
-    <!-- PAGE SUIVI -->
-    <div id="page-suivi" class="page">
-      <p class="sect-lbl">Suivi de mes commandes</p>
-      <div id="suivi-container"></div>
-    </div>
-    <!-- PAGE PROFIL -->
-    <div id="page-profil" class="page">
-      <p class="sect-lbl">Mon profil</p>
-      <div id="profil-container"></div>
-    </div>
+    <div id="page-suivi" class="page"><p class="sect-lbl">Mes commandes</p><div id="suivi-container"><div class="loader">Chargement…</div></div></div>
+    <div id="page-profil" class="page"><p class="sect-lbl">Mon profil</p><div id="profil-container"></div></div>
   </div>
   <nav class="nav">
-    <button class="nb on" onclick="goPage('menu',this)">
-      <span class="nb-icon">🍽️</span><span>Menu</span>
-    </button>
-    <button class="nb" onclick="goPage('panier',this)">
-      <span class="nb-icon">🛒</span><span id="cart-label">Panier</span>
-    </button>
-    <button class="nb" onclick="goPage('suivi',this)">
-      <span class="nb-icon">📋</span><span>Suivi</span>
-    </button>
-    <button class="nb" onclick="goPage('profil',this)">
-      <span class="nb-icon">👤</span><span>Profil</span>
-    </button>
+    <button class="nb on" onclick="goPage('menu',this)"><span class="nb-icon">🍽️</span><span>Menu</span></button>
+    <button class="nb" onclick="goPage('panier',this)"><span class="nb-icon">🛒</span><span id="cart-label">Panier</span></button>
+    <button class="nb" onclick="goPage('suivi',this)"><span class="nb-icon">📋</span><span>Suivi</span></button>
+    <button class="nb" onclick="goPage('profil',this)"><span class="nb-icon">👤</span><span>Profil</span></button>
   </nav>
 </div>
 
-<!-- ══════════════ ADMIN ══════════════ -->
+<!-- ══ ADMIN ══ -->
 <div id="screen-admin" class="admin-screen hidden">
   <div class="admin-hdr">
-    <div class="admin-hdr-t">Espace Administrateur — Fête de l'Apothéose</div>
+    <div class="admin-hdr-t"><span class="live-dot"></span>Admin — Fête de l'Apothéose</div>
     <button class="hdr-btn" onclick="showLogin()">Quitter</button>
   </div>
   <div class="admin-nav">
@@ -304,57 +241,36 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:1
     <button class="anb" onclick="goAdmin2('clients',this)">Clients</button>
   </div>
   <div class="admin-content">
-    <!-- TABLEAU DE BORD -->
     <div id="apage-tableau" class="apage on">
       <div class="stat-row" id="admin-stats"></div>
       <p class="sect-lbl">Commandes récentes</p>
       <div id="admin-recent"></div>
     </div>
-    <!-- COMMANDES -->
-    <div id="apage-commandes" class="apage">
-      <p class="sect-lbl">Toutes les commandes</p>
-      <div id="admin-orders"></div>
-    </div>
-    <!-- TABLES -->
-    <div id="apage-tables" class="apage">
-      <p class="sect-lbl">État des tables</p>
-      <div class="table-grid-admin" id="admin-tables"></div>
-    </div>
-    <!-- PLATS -->
+    <div id="apage-commandes" class="apage"><p class="sect-lbl">Toutes les commandes</p><div id="admin-orders"></div></div>
+    <div id="apage-tables" class="apage"><p class="sect-lbl">État des tables</p><div class="tgrid-admin" id="admin-tables"></div></div>
     <div id="apage-plats" class="apage">
       <p class="sect-lbl">Ajouter un plat</p>
       <div class="plat-form">
         <div class="plat-form-grid">
-          <div class="field"><label>Nom du plat</label><input id="np-nom" type="text" placeholder="Riz au poulet"></div>
-          <div class="field"><label>Catégorie</label>
-            <select id="np-cat">
-              <option>Plat principal</option>
-              <option>Entrée</option>
-              <option>Boisson</option>
-              <option>Dessert</option>
-            </select>
-          </div>
-          <div class="field"><label>Emoji</label><input id="np-emoji" type="text" placeholder="🍚" style="font-size:20px"></div>
-          <div class="field"><label>Description</label><input id="np-desc" type="text" placeholder="Courte description"></div>
+          <div class="field"><label>Nom</label><input id="np-nom" type="text" placeholder="Riz au poulet"></div>
+          <div class="field"><label>Catégorie</label><select id="np-cat"><option>Plat principal</option><option>Entrée</option><option>Boisson</option><option>Dessert</option></select></div>
+          <div class="field"><label>Emoji</label><input id="np-emoji" type="text" placeholder="🍚"></div>
+          <div class="field"><label>Description</label><input id="np-desc" type="text" placeholder="Description courte"></div>
         </div>
         <button class="btn-primary" style="margin-top:12px" onclick="addPlat()">Ajouter ce plat</button>
       </div>
       <p class="sect-lbl">Liste des plats</p>
       <div id="admin-plats"></div>
     </div>
-    <!-- CLIENTS -->
-    <div id="apage-clients" class="apage">
-      <p class="sect-lbl">Clients inscrits</p>
-      <div id="admin-clients"></div>
-    </div>
+    <div id="apage-clients" class="apage"><p class="sect-lbl">Clients inscrits</p><div id="admin-clients"></div></div>
   </div>
 </div>
 
-<!-- ADMIN LOGIN MODAL -->
+<!-- MODAL ADMIN -->
 <div id="modal-admin" class="modal-bg hidden">
   <div class="modal">
     <div class="modal-title">Accès administrateur</div>
-    <div class="field"><label>Mot de passe admin</label><input id="admin-pwd" type="password" placeholder="••••••"></div>
+    <div class="field"><label>Mot de passe</label><input id="admin-pwd" type="password" placeholder="••••••"></div>
     <div class="modal-btns">
       <button class="btn-sec" onclick="closeModal()">Annuler</button>
       <button class="btn-primary" onclick="checkAdminPwd()">Entrer</button>
@@ -364,133 +280,216 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#f0efe9;min-height:1
 
 <div class="toast" id="toast"></div>
 
-<script>
+<!-- ══════════════ FIREBASE SDK ══════════════ -->
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {
+  getFirestore, collection, doc,
+  addDoc, setDoc, updateDoc, deleteDoc,
+  getDoc, getDocs, onSnapshot,
+  query, orderBy, serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
 // ══════════════════════════════════════════
-//  DONNÉES
+//  🔴 REMPLACEZ CES VALEURS PAR LES VÔTRES
+//  (Console Firebase > Paramètres > Vos applis)
 // ══════════════════════════════════════════
-var ADMIN_PWD = "apothéose2025";
-var NB_TABLES = 10;
-
-var plats = [
-  {id:1, nom:"Riz au poulet grillé",     cat:"Plat principal", emoji:"🍚", desc:"Riz parfumé aux épices douces", dispo:true},
-  {id:2, nom:"Attiéké au poisson braisé",cat:"Plat principal", emoji:"🐟", desc:"Spécialité ivoirienne",         dispo:true},
-  {id:3, nom:"Foutou soupe graine",      cat:"Plat principal", emoji:"🥘", desc:"Plat traditionnel savoureux",   dispo:true},
-  {id:4, nom:"Salade fraîche de légumes",cat:"Entrée",         emoji:"🥗", desc:"Légumes croquants de saison",   dispo:true},
-  {id:5, nom:"Jus de bissap",            cat:"Boisson",        emoji:"🧃", desc:"Hibiscus frais et sucré",       dispo:true},
-  {id:6, nom:"Eau minérale",             cat:"Boisson",        emoji:"💧", desc:"Eau fraîche",                   dispo:true},
-  {id:7, nom:"Gâteau d'apothéose",       cat:"Dessert",        emoji:"🎂", desc:"Gâteau spécial de la soirée",   dispo:true},
-];
-
-var clients = {};   // identifiant → {id, num, table, seat}
-var cart = [];      // [{platId, qty}]
-var orders = [];    // [{id, clientId, table, seat, items, remarque, statut, heure}]
-var currentUser = null;
-var platNextId = 100;
-
-var STATUS_LABELS = {
-  'envoyee':'Envoyée','recue':'Reçue','preparation':'En préparation','prete':'Prête','servie':'Servie','annulee':'Annulée'
+const firebaseConfig = {
+  apiKey:            "AIzaSyCimb-QvWRQCgMcvfzvYJtzyjCPf24gxkQ",
+  authDomain:        "apotheose-app.firebaseapp.com",
+  projectId:         "apotheose-app",
+  storageBucket:     "apotheose-app.firebasestorage.app",
+  messagingSenderId: "317529964496",
+  appId:             "1:317529964496:web:c090531284950a4a8e43d5",
 };
-var STATUS_STEPS = ['envoyee','recue','preparation','prete','servie'];
+
+// Détection config non remplie
+if (firebaseConfig.apiKey === "VOTRE_API_KEY") {
+  document.body.innerHTML = `
+    <div class="config-warning" style="margin:40px auto;max-width:500px">
+      <strong>⚠️ Configuration Firebase manquante</strong>
+      Ouvrez ce fichier HTML dans un éditeur, trouvez la section
+      <code>firebaseConfig</code> et remplacez les valeurs par celles
+      de votre projet Firebase (Console Firebase → Paramètres du projet → Vos applis).
+    </div>`;
+  throw new Error("Firebase config not set");
+}
+
+const app = initializeApp(firebaseConfig);
+const db  = getFirestore(app);
+
+// ══════════════════════════════════════════
+//  ÉTAT LOCAL
+// ══════════════════════════════════════════
+const ADMIN_PWD = "apothéose2025";
+const STATUS_STEPS = ['envoyee','preparation','prete','servie'];
+const STATUS_LABELS = {envoyee:'Envoyée',preparation:'En préparation',prete:'Prête',servie:'Servie',annulee:'Annulée'};
+
+let currentUser = null;
+let cart = [];
+let platCache = [];    // cache local des plats
+let ordersCache = [];  // cache local des commandes
+let clientsCache = []; // cache local des clients
+let unsubscribers = []; // pour arrêter les listeners
 
 // ══════════════════════════════════════════
 //  AUTH
 // ══════════════════════════════════════════
-function showLogin(){
-  document.querySelectorAll('.screen,.admin-screen').forEach(function(e){e.classList.add('hidden')});
+window.showLogin = () => {
+  stopListeners();
+  document.querySelectorAll('.screen,.admin-screen').forEach(e=>e.classList.add('hidden'));
   document.getElementById('screen-login').classList.remove('hidden');
-}
-function showRegister(){
+};
+window.showRegister = () => {
   document.getElementById('screen-login').classList.add('hidden');
-  var sel = document.getElementById('reg-table');
-  sel.innerHTML = '<option value="">— Choisir votre table —</option>';
-  for(var t=1;t<=NB_TABLES;t++) sel.innerHTML += '<option value="'+t+'">Table '+t+'</option>';
   document.getElementById('screen-register').classList.remove('hidden');
-}
-function doRegister(){
-  var id   = document.getElementById('reg-id').value.trim().toUpperCase();
-  var num  = document.getElementById('reg-num').value.trim();
-  var tbl  = document.getElementById('reg-table').value;
-  var seat = document.getElementById('reg-seat').value;
-  if(!id||!num||!tbl||!seat){showToast('Remplissez tous les champs');return;}
-  if(clients[id]){showToast('Identifiant déjà inscrit');return;}
-  clients[id] = {id:id, num:num, table:parseInt(tbl), seat:parseInt(seat)};
-  showToast('Inscription réussie !');
-  currentUser = clients[id];
-  openApp();
-}
-function doLogin(){
-  var id  = document.getElementById('login-id').value.trim().toUpperCase();
-  var num = document.getElementById('login-num').value.trim();
-  if(!id||!num){showToast('Remplissez tous les champs');return;}
-  // demo: créer automatiquement si inconnu
-  if(!clients[id]){
-    showToast('Identifiant inconnu — inscrivez-vous d\'abord');
-    return;
-  }
-  if(clients[id].num !== num){showToast('Numéro incorrect');return;}
-  currentUser = clients[id];
-  openApp();
-}
-function openApp(){
-  cart = [];
-  document.querySelectorAll('.screen,.admin-screen').forEach(function(e){e.classList.add('hidden')});
-  document.getElementById('screen-app').classList.remove('hidden');
-  document.getElementById('app-subtitle').textContent = 'Table '+currentUser.table+' · Siège '+currentUser.seat;
-  goPage('menu', document.querySelector('.nb'));
-  renderMenu();
-}
-function logout(){
-  currentUser = null; cart = [];
-  showLogin();
-}
-function goAdmin(){
+};
+window.goAdmin = () => {
   document.getElementById('admin-pwd').value='';
   document.getElementById('modal-admin').classList.remove('hidden');
-}
-function checkAdminPwd(){
-  if(document.getElementById('admin-pwd').value === ADMIN_PWD){
+};
+window.closeModal = () => document.getElementById('modal-admin').classList.add('hidden');
+
+window.doRegister = async () => {
+  const id   = document.getElementById('reg-id').value.trim().toUpperCase();
+  const num  = document.getElementById('reg-num').value.trim();
+  const tbl  = document.getElementById('reg-table').value;
+  const seat = document.getElementById('reg-seat').value;
+  if (!id||!num||!tbl||!seat) { showToast('Remplissez tous les champs'); return; }
+  const btn = document.getElementById('btn-register');
+  btn.disabled = true; btn.textContent = 'Enregistrement…';
+  try {
+    const ref = doc(db, 'clients', id);
+    const snap = await getDoc(ref);
+    if (snap.exists()) { showToast('Identifiant déjà utilisé'); btn.disabled=false; btn.textContent='Confirmer l\'inscription'; return; }
+    await setDoc(ref, { id, num, table: parseInt(tbl), seat: parseInt(seat), createdAt: serverTimestamp() });
+    currentUser = { id, num, table: parseInt(tbl), seat: parseInt(seat) };
+    showToast('Inscription réussie !');
+    openApp();
+  } catch(e) { showToast('Erreur : '+e.message); btn.disabled=false; btn.textContent='Confirmer l\'inscription'; }
+};
+
+window.doLogin = async () => {
+  const id  = document.getElementById('login-id').value.trim().toUpperCase();
+  const num = document.getElementById('login-num').value.trim();
+  if (!id||!num) { showToast('Remplissez tous les champs'); return; }
+  const btn = document.getElementById('btn-login');
+  btn.disabled=true; btn.textContent='Connexion…';
+  try {
+    const snap = await getDoc(doc(db,'clients',id));
+    if (!snap.exists()) { showToast('Identifiant inconnu — inscrivez-vous'); btn.disabled=false; btn.textContent='Se connecter'; return; }
+    const data = snap.data();
+    if (data.num !== num) { showToast('Numéro incorrect'); btn.disabled=false; btn.textContent='Se connecter'; return; }
+    currentUser = data;
+    openApp();
+  } catch(e) { showToast('Erreur : '+e.message); btn.disabled=false; btn.textContent='Se connecter'; }
+};
+
+window.checkAdminPwd = () => {
+  if (document.getElementById('admin-pwd').value === ADMIN_PWD) {
     closeModal();
-    document.querySelectorAll('.screen,.admin-screen').forEach(function(e){e.classList.add('hidden')});
+    document.querySelectorAll('.screen,.admin-screen').forEach(e=>e.classList.add('hidden'));
     document.getElementById('screen-admin').classList.remove('hidden');
-    renderAdmin();
-  } else {
-    showToast('Mot de passe incorrect');
-  }
-}
-function closeModal(){ document.getElementById('modal-admin').classList.add('hidden'); }
+    startAdminListeners();
+  } else { showToast('Mot de passe incorrect'); }
+};
+
+window.logout = () => { currentUser=null; cart=[]; stopListeners(); showLogin(); };
 
 // ══════════════════════════════════════════
 //  NAVIGATION CLIENT
 // ══════════════════════════════════════════
-function goPage(name, btn){
-  document.querySelectorAll('.page').forEach(function(e){e.classList.remove('on')});
-  document.querySelectorAll('.nb').forEach(function(e){e.classList.remove('on')});
-  document.getElementById('page-'+name).classList.add('on');
-  if(btn) btn.classList.add('on');
-  if(name==='panier') renderCart();
-  if(name==='suivi')  renderSuivi();
-  if(name==='profil') renderProfil();
+function openApp() {
+  cart=[];
+  document.querySelectorAll('.screen,.admin-screen').forEach(e=>e.classList.add('hidden'));
+  document.getElementById('screen-app').classList.remove('hidden');
+  document.getElementById('app-subtitle').textContent = `Table ${currentUser.table} · Siège ${currentUser.seat}`;
+  goPage('menu', document.querySelector('.nb'));
+  startClientListeners();
 }
+
+window.goPage = (name, btn) => {
+  document.querySelectorAll('.page').forEach(e=>e.classList.remove('on'));
+  document.querySelectorAll('.nb').forEach(e=>e.classList.remove('on'));
+  document.getElementById('page-'+name).classList.add('on');
+  if (btn) btn.classList.add('on');
+  if (name==='panier') renderCart();
+  if (name==='suivi')  renderSuivi();
+  if (name==='profil') renderProfil();
+};
+
+// ══════════════════════════════════════════
+//  LISTENERS TEMPS RÉEL — CLIENT
+// ══════════════════════════════════════════
+function startClientListeners() {
+  stopListeners();
+  // Écoute plats en temps réel
+  const u1 = onSnapshot(collection(db,'plats'), snap => {
+    platCache = snap.docs.map(d=>({fbId:d.id,...d.data()}));
+    renderMenu();
+  });
+  // Écoute mes commandes en temps réel
+  const u2 = onSnapshot(
+    query(collection(db,'commandes'), orderBy('createdAt','desc')),
+    snap => {
+      ordersCache = snap.docs.map(d=>({fbId:d.id,...d.data()}));
+      // Rafraîchir suivi si ouvert
+      if (document.getElementById('page-suivi').classList.contains('on')) renderSuivi();
+    }
+  );
+  unsubscribers = [u1, u2];
+}
+
+// ══════════════════════════════════════════
+//  LISTENERS TEMPS RÉEL — ADMIN
+// ══════════════════════════════════════════
+function startAdminListeners() {
+  stopListeners();
+  const u1 = onSnapshot(collection(db,'plats'), snap => {
+    platCache = snap.docs.map(d=>({fbId:d.id,...d.data()}));
+    renderAdminPlats(); renderAdminStats();
+  });
+  const u2 = onSnapshot(
+    query(collection(db,'commandes'), orderBy('createdAt','desc')),
+    snap => {
+      ordersCache = snap.docs.map(d=>({fbId:d.id,...d.data()}));
+      renderAdminStats();
+      renderAdminOrders('admin-recent', 5);
+      renderAdminOrders('admin-orders', 999);
+      renderAdminTables();
+    }
+  );
+  const u3 = onSnapshot(collection(db,'clients'), snap => {
+    clientsCache = snap.docs.map(d=>({fbId:d.id,...d.data()}));
+    renderAdminClients(); renderAdminStats(); renderAdminTables();
+  });
+  unsubscribers = [u1,u2,u3];
+}
+
+function stopListeners() { unsubscribers.forEach(u=>u()); unsubscribers=[]; }
 
 // ══════════════════════════════════════════
 //  MENU
 // ══════════════════════════════════════════
-function renderMenu(){
-  var cats = [];
-  plats.forEach(function(p){ if(cats.indexOf(p.cat)<0) cats.push(p.cat); });
-  var html = '';
-  cats.forEach(function(cat){
-    html += '<div class="cat-title">'+cat+'</div>';
-    plats.filter(function(p){return p.cat===cat;}).forEach(function(p){
-      html += '<div class="menu-item">'
-        +'<div class="menu-emoji">'+p.emoji+'</div>'
-        +'<div class="menu-info">'
-        +'<div class="menu-name">'+p.nom+'</div>'
-        +'<div class="menu-desc">'+p.desc+'</div>'
-        +'<span class="menu-badge '+(p.dispo?'badge-ok':'badge-no')+'">'+(p.dispo?'Disponible':'Indisponible')+'</span>'
-        +'</div>'
-        +'<button class="btn-add" '+(p.dispo?'':'disabled ')+'onclick="addToCart('+p.id+')">+</button>'
-        +'</div>';
+function renderMenu() {
+  if (!platCache.length) {
+    document.getElementById('menu-container').innerHTML = '<div class="loader">Menu vide — l\'admin n\'a pas encore ajouté de plats.</div>';
+    return;
+  }
+  const cats = [...new Set(platCache.map(p=>p.cat))];
+  let html = '';
+  cats.forEach(cat => {
+    html += `<div class="cat-title">${cat}</div>`;
+    platCache.filter(p=>p.cat===cat).forEach(p => {
+      html += `<div class="menu-item">
+        <div class="menu-emoji">${p.emoji||'🍽️'}</div>
+        <div class="menu-info">
+          <div class="menu-name">${p.nom}</div>
+          <div class="menu-desc">${p.desc||''}</div>
+          <span class="menu-badge ${p.dispo?'badge-ok':'badge-no'}">${p.dispo?'Disponible':'Indisponible'}</span>
+        </div>
+        <button class="btn-add" ${p.dispo?'':'disabled'} onclick="addToCart('${p.fbId}')">+</button>
+      </div>`;
     });
   });
   document.getElementById('menu-container').innerHTML = html;
@@ -499,247 +498,256 @@ function renderMenu(){
 // ══════════════════════════════════════════
 //  PANIER
 // ══════════════════════════════════════════
-function addToCart(id){
-  var existing = cart.find(function(c){return c.platId===id;});
-  if(existing) existing.qty++;
-  else cart.push({platId:id, qty:1});
-  updateCartBadge();
-  showToast('Ajouté au panier !');
-}
-function updateCartBadge(){
-  var total = cart.reduce(function(s,c){return s+c.qty;},0);
-  document.getElementById('cart-label').textContent = total ? 'Panier ('+total+')' : 'Panier';
-}
-function renderCart(){
-  var container = document.getElementById('cart-container');
-  var empty = document.getElementById('cart-empty');
-  if(!cart.length){container.innerHTML='';empty.classList.remove('hidden');document.getElementById('btn-valider').style.opacity='.4';return;}
-  empty.classList.add('hidden');
-  document.getElementById('btn-valider').style.opacity='1';
-  var html='';
-  cart.forEach(function(c){
-    var p = plats.find(function(pl){return pl.id===c.platId;});
-    if(!p) return;
-    html+='<div class="cart-item">'
-      +'<div style="font-size:22px;width:34px;text-align:center">'+p.emoji+'</div>'
-      +'<div class="cart-name">'+p.nom+'</div>'
-      +'<div class="qty-ctrl">'
-      +'<button class="qty-btn" onclick="changeQty('+c.platId+',-1)">−</button>'
-      +'<span class="qty-num">'+c.qty+'</span>'
-      +'<button class="qty-btn" onclick="changeQty('+c.platId+',1)">+</button>'
-      +'</div></div>';
-  });
-  container.innerHTML = html;
-}
-function changeQty(id, delta){
-  var idx = cart.findIndex(function(c){return c.platId===id;});
-  if(idx<0) return;
-  cart[idx].qty += delta;
-  if(cart[idx].qty<=0) cart.splice(idx,1);
-  updateCartBadge();
-  renderCart();
-}
-function validerCommande(){
-  if(!cart.length){showToast('Panier vide');return;}
-  var ord = {
-    id: 'CMD'+String(orders.length+1).padStart(3,'0'),
-    clientId: currentUser.id,
-    table: currentUser.table,
-    seat: currentUser.seat,
-    items: cart.map(function(c){return {platId:c.platId,qty:c.qty};}),
-    remarque: document.getElementById('remark-input').value.trim(),
-    statut: 'envoyee',
-    heure: new Date().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'})
-  };
-  orders.push(ord);
-  cart = [];
-  document.getElementById('remark-input').value='';
-  updateCartBadge();
-  showToast('Commande envoyée ! Bonne fête 🎉');
-  goPage('suivi', document.querySelectorAll('.nb')[2]);
+window.addToCart = (fbId) => {
+  const ex = cart.find(c=>c.platId===fbId);
+  if (ex) ex.qty++; else cart.push({platId:fbId,qty:1});
+  updateCartBadge(); showToast('Ajouté au panier !');
+};
+
+function updateCartBadge() {
+  const total = cart.reduce((s,c)=>s+c.qty,0);
+  document.getElementById('cart-label').textContent = total ? `Panier (${total})` : 'Panier';
 }
 
-// ══════════════════════════════════════════
-//  SUIVI
-// ══════════════════════════════════════════
-function renderSuivi(){
-  var myOrders = orders.filter(function(o){return o.clientId===currentUser.id;});
-  var container = document.getElementById('suivi-container');
-  if(!myOrders.length){container.innerHTML='<div style="text-align:center;padding:40px;color:#ccc;font-size:13px">Aucune commande pour le moment.</div>';return;}
-  var html='';
-  myOrders.slice().reverse().forEach(function(o){
-    var stepIdx = STATUS_STEPS.indexOf(o.statut);
-    var stepsHtml='<div class="status-steps">';
-    STATUS_STEPS.forEach(function(s,i){
-      var cls = i<stepIdx?'done':i===stepIdx?'cur':'';
-      stepsHtml+='<div class="step '+cls+'"><div class="step-dot">'+(i<=stepIdx?'✓':'')+'</div><div class="step-lbl">'+STATUS_LABELS[s]+'</div></div>';
+function renderCart() {
+  const c = document.getElementById('cart-container');
+  const e = document.getElementById('cart-empty');
+  if (!cart.length) { c.innerHTML=''; e.classList.remove('hidden'); document.getElementById('btn-valider').style.opacity='.4'; return; }
+  e.classList.add('hidden'); document.getElementById('btn-valider').style.opacity='1';
+  c.innerHTML = cart.map(item => {
+    const p = platCache.find(pl=>pl.fbId===item.platId);
+    if (!p) return '';
+    return `<div class="cart-item">
+      <div style="font-size:22px;width:34px;text-align:center">${p.emoji||'🍽️'}</div>
+      <div class="cart-name">${p.nom}</div>
+      <div class="qty-ctrl">
+        <button class="qty-btn" onclick="changeQty('${item.platId}',-1)">−</button>
+        <span class="qty-num">${item.qty}</span>
+        <button class="qty-btn" onclick="changeQty('${item.platId}',1)">+</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+window.changeQty = (id, delta) => {
+  const idx = cart.findIndex(c=>c.platId===id);
+  if (idx<0) return;
+  cart[idx].qty += delta;
+  if (cart[idx].qty<=0) cart.splice(idx,1);
+  updateCartBadge(); renderCart();
+};
+
+window.validerCommande = async () => {
+  if (!cart.length) { showToast('Panier vide'); return; }
+  const btn = document.getElementById('btn-valider');
+  btn.disabled=true; btn.textContent='Envoi…';
+  try {
+    await addDoc(collection(db,'commandes'), {
+      clientId: currentUser.id,
+      table: currentUser.table,
+      seat: currentUser.seat,
+      items: cart.map(c=>({platId:c.platId,qty:c.qty})),
+      remarque: document.getElementById('remark-input').value.trim(),
+      statut: 'envoyee',
+      createdAt: serverTimestamp()
     });
-    stepsHtml+='</div>';
-    var itemsStr = o.items.map(function(it){
-      var p=plats.find(function(pl){return pl.id===it.platId;});
-      return (p?p.emoji+' ':'')+''+(p?p.nom:'?')+' ×'+it.qty;
+    cart=[];
+    document.getElementById('remark-input').value='';
+    updateCartBadge();
+    showToast('Commande envoyée ! 🎉');
+    goPage('suivi', document.querySelectorAll('.nb')[2]);
+  } catch(e) { showToast('Erreur : '+e.message); }
+  btn.disabled=false; btn.textContent='Envoyer ma commande';
+};
+
+// ══════════════════════════════════════════
+//  SUIVI CLIENT (temps réel via cache)
+// ══════════════════════════════════════════
+function renderSuivi() {
+  if (!currentUser) return;
+  const my = ordersCache.filter(o=>o.clientId===currentUser.id);
+  const el = document.getElementById('suivi-container');
+  if (!my.length) { el.innerHTML='<div style="text-align:center;padding:40px;color:#ccc;font-size:13px">Aucune commande pour le moment.</div>'; return; }
+  el.innerHTML = my.map(o => {
+    const stepIdx = STATUS_STEPS.indexOf(o.statut);
+    const steps = STATUS_STEPS.map((s,i)=>
+      `<div class="step ${i<stepIdx?'done':i===stepIdx?'cur':''}">
+        <div class="step-dot">${i<=stepIdx?'✓':''}</div>
+        <div class="step-lbl">${STATUS_LABELS[s]}</div>
+      </div>`).join('');
+    const items = (o.items||[]).map(it=>{
+      const p = platCache.find(pl=>pl.fbId===it.platId);
+      return `${p?p.emoji:''} ${p?p.nom:'?'} ×${it.qty}`;
     }).join(' · ');
-    html+='<div class="status-card">'
-      +'<div class="status-hdr"><span class="status-id">'+o.id+'</span><span class="status-time">'+o.heure+'</span></div>'
-      +stepsHtml
-      +'<div class="status-items">'+itemsStr+'</div>'
-      +(o.remarque?'<div style="font-size:12px;color:#aaa;font-style:italic;margin-top:4px">Note : '+o.remarque+'</div>':'')
-      +'</div>';
-  });
-  container.innerHTML = html;
+    const heure = o.createdAt?.toDate ? o.createdAt.toDate().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}) : '—';
+    return `<div class="status-card">
+      <div class="status-hdr"><span class="status-id">Table ${o.table} · Siège ${o.seat}</span><span class="status-time">${heure}</span></div>
+      <div class="status-steps">${steps}</div>
+      <div class="status-items">${items}</div>
+      ${o.remarque?`<div style="font-size:12px;color:#aaa;font-style:italic;margin-top:4px">Note : ${o.remarque}</div>`:''}
+    </div>`;
+  }).join('');
 }
 
 // ══════════════════════════════════════════
 //  PROFIL
 // ══════════════════════════════════════════
-function renderProfil(){
-  if(!currentUser) return;
-  var myOrders = orders.filter(function(o){return o.clientId===currentUser.id;});
-  document.getElementById('profil-container').innerHTML=
-    '<div class="profil-card">'
-    +'<div class="profil-avatar">'+currentUser.id.slice(0,2)+'</div>'
-    +'<div class="profil-name">'+currentUser.id+'</div>'
-    +'<div class="profil-info">Numéro '+currentUser.num+'</div>'
-    +'</div>'
-    +'<div class="profil-card">'
-    +'<div class="info-row"><span class="info-label">Table</span><span class="info-val">Table '+currentUser.table+'</span></div>'
-    +'<div class="info-row"><span class="info-label">Siège</span><span class="info-val">Siège '+currentUser.seat+'</span></div>'
-    +'<div class="info-row"><span class="info-label">Commandes</span><span class="info-val">'+myOrders.length+'</span></div>'
-    +'<div class="info-row"><span class="info-label">Événement</span><span class="info-val">Fête de l\'Apothéose</span></div>'
-    +'</div>'
-    +'<button class="btn-sec" onclick="logout()">Se déconnecter</button>';
+function renderProfil() {
+  if (!currentUser) return;
+  const my = ordersCache.filter(o=>o.clientId===currentUser.id).length;
+  document.getElementById('profil-container').innerHTML = `
+    <div class="profil-card">
+      <div class="profil-avatar">${currentUser.id.slice(0,2)}</div>
+      <div style="font-size:17px;font-weight:700">${currentUser.id}</div>
+      <div style="font-size:13px;color:#888;margin-top:2px">Numéro ${currentUser.num}</div>
+    </div>
+    <div class="profil-card">
+      <div class="info-row"><span class="info-label">Table</span><span class="info-val">Table ${currentUser.table}</span></div>
+      <div class="info-row"><span class="info-label">Siège</span><span class="info-val">Siège ${currentUser.seat}</span></div>
+      <div class="info-row"><span class="info-label">Commandes</span><span class="info-val">${my}</span></div>
+    </div>
+    <button class="btn-sec" onclick="logout()">Se déconnecter</button>`;
 }
 
 // ══════════════════════════════════════════
-//  ADMIN
+//  ADMIN — NAVIGATION
 // ══════════════════════════════════════════
-function goAdmin2(name, btn){
-  document.querySelectorAll('.apage').forEach(function(e){e.classList.remove('on')});
-  document.querySelectorAll('.anb').forEach(function(e){e.classList.remove('on')});
+window.goAdmin2 = (name, btn) => {
+  document.querySelectorAll('.apage').forEach(e=>e.classList.remove('on'));
+  document.querySelectorAll('.anb').forEach(e=>e.classList.remove('on'));
   document.getElementById('apage-'+name).classList.add('on');
-  if(btn) btn.classList.add('on');
-  renderAdmin();
+  if (btn) btn.classList.add('on');
+};
+
+// ══════════════════════════════════════════
+//  ADMIN — RENDU
+// ══════════════════════════════════════════
+function renderAdminStats() {
+  const el = document.getElementById('admin-stats');
+  if (!el) return;
+  const enCours = ordersCache.filter(o=>['envoyee','preparation','prete'].includes(o.statut)).length;
+  el.innerHTML = `
+    <div class="stat-box"><div class="stat-n">${ordersCache.length}</div><div class="stat-l">Commandes total</div></div>
+    <div class="stat-box"><div class="stat-n">${enCours}</div><div class="stat-l">En cours</div></div>
+    <div class="stat-box"><div class="stat-n">${ordersCache.filter(o=>o.statut==='servie').length}</div><div class="stat-l">Servies</div></div>
+    <div class="stat-box"><div class="stat-n">${clientsCache.length}</div><div class="stat-l">Clients</div></div>`;
 }
-function renderAdmin(){
-  renderAdminStats();
-  renderAdminOrders('admin-recent', 5);
-  renderAdminOrders('admin-orders', 999);
-  renderAdminTables();
-  renderAdminPlats();
-  renderAdminClients();
-}
-function renderAdminStats(){
-  var nb = document.getElementById('admin-stats');
-  if(!nb) return;
-  var total = orders.length;
-  var enCours = orders.filter(function(o){return ['envoyee','recue','preparation','prete'].indexOf(o.statut)>-1;}).length;
-  var servis = orders.filter(function(o){return o.statut==='servie';}).length;
-  var nbClients = Object.keys(clients).length;
-  nb.innerHTML=
-    '<div class="stat-box"><div class="stat-n">'+total+'</div><div class="stat-l">Commandes total</div></div>'
-    +'<div class="stat-box"><div class="stat-n">'+enCours+'</div><div class="stat-l">En cours</div></div>'
-    +'<div class="stat-box"><div class="stat-n">'+servis+'</div><div class="stat-l">Servies</div></div>'
-    +'<div class="stat-box"><div class="stat-n">'+nbClients+'</div><div class="stat-l">Clients</div></div>';
-}
-function renderAdminOrders(containerId, max){
-  var el = document.getElementById(containerId);
-  if(!el) return;
-  var list = orders.slice().reverse().slice(0,max);
-  if(!list.length){el.innerHTML='<div style="color:#ccc;font-size:13px;padding:12px">Aucune commande.</div>';return;}
-  var html='';
-  list.forEach(function(o){
-    var itemsStr = o.items.map(function(it){
-      var p=plats.find(function(pl){return pl.id===it.platId;});
-      return (p?p.emoji:'')+(p?' '+p.nom:'?')+' ×'+it.qty;
+
+function renderAdminOrders(containerId, max) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  const list = ordersCache.slice(0, max);
+  if (!list.length) { el.innerHTML='<div style="color:#ccc;font-size:13px;padding:12px">Aucune commande.</div>'; return; }
+  el.innerHTML = list.map(o => {
+    const heure = o.createdAt?.toDate ? o.createdAt.toDate().toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'}) : '—';
+    const items = (o.items||[]).map(it=>{
+      const p=platCache.find(pl=>pl.fbId===it.platId);
+      return `${p?p.emoji:''} ${p?p.nom:'?'} ×${it.qty}`;
     }).join('<br>');
-    var sCls='st-'+o.statut;
-    html+='<div class="order-card">'
-      +'<div class="order-hdr">'
-      +'<div><div class="order-id">'+o.id+' — Table '+o.table+', Siège '+o.seat+'</div>'
-      +'<div class="order-meta">Client : '+o.clientId+' · '+o.heure+'</div></div>'
-      +'<span class="badge-status '+sCls+'">'+STATUS_LABELS[o.statut]+'</span>'
-      +'</div>'
-      +'<div class="order-items">'+itemsStr+'</div>'
-      +(o.remarque?'<div class="order-note">Note : '+o.remarque+'</div>':'')
-      +'<div class="order-actions">'
-      +(o.statut!=='preparation'&&o.statut!=='prete'&&o.statut!=='servie'&&o.statut!=='annulee'?'<button class="action-btn ab-prep" onclick="setStatus(\''+o.id+'\',\'preparation\')">En préparation</button>':'')
-      +(o.statut==='preparation'?'<button class="action-btn ab-prete" onclick="setStatus(\''+o.id+'\',\'prete\')">Prête</button>':'')
-      +(o.statut==='prete'?'<button class="action-btn ab-servie" onclick="setStatus(\''+o.id+'\',\'servie\')">Servie ✓</button>':'')
-      +(o.statut!=='servie'&&o.statut!=='annulee'?'<button class="action-btn ab-annulee" onclick="setStatus(\''+o.id+'\',\'annulee\')">Annuler</button>':'')
-      +'</div></div>';
-  });
-  el.innerHTML = html;
+    const actions = [
+      o.statut==='envoyee' ? `<button class="action-btn ab-prep" onclick="setStatus('${o.fbId}','preparation')">En préparation</button>` : '',
+      o.statut==='preparation' ? `<button class="action-btn ab-prete" onclick="setStatus('${o.fbId}','prete')">Prête</button>` : '',
+      o.statut==='prete' ? `<button class="action-btn ab-servie" onclick="setStatus('${o.fbId}','servie')">Servie ✓</button>` : '',
+      !['servie','annulee'].includes(o.statut) ? `<button class="action-btn ab-ann" onclick="setStatus('${o.fbId}','annulee')">Annuler</button>` : ''
+    ].join('');
+    return `<div class="order-card">
+      <div class="order-hdr">
+        <div><div class="order-id">Table ${o.table} · Siège ${o.seat}</div><div class="order-meta">Client : ${o.clientId} · ${heure}</div></div>
+        <span class="badge-status st-${o.statut}">${STATUS_LABELS[o.statut]||o.statut}</span>
+      </div>
+      <div class="order-items">${items}</div>
+      ${o.remarque?`<div style="font-size:12px;color:#888;font-style:italic;margin-bottom:8px">Note : ${o.remarque}</div>`:''}
+      <div class="order-actions">${actions}</div>
+    </div>`;
+  }).join('');
 }
-function setStatus(id, statut){
-  var o = orders.find(function(x){return x.id===id;});
-  if(o){ o.statut=statut; renderAdmin(); showToast('Statut mis à jour : '+STATUS_LABELS[statut]); }
-}
-function renderAdminTables(){
-  var el = document.getElementById('admin-tables');
-  if(!el) return;
-  var html='';
-  for(var t=1;t<=NB_TABLES;t++){
-    var tc = Object.values(clients).filter(function(c){return c.table===t;});
-    var cls = tc.length===4?'full':tc.length>0?'occupied':'';
-    html+='<div class="tbox '+cls+'"><div class="tbox-num">'+t+'</div><div class="tbox-s">'+tc.length+'/4</div></div>';
+
+window.setStatus = async (fbId, statut) => {
+  try {
+    await updateDoc(doc(db,'commandes',fbId), { statut });
+    showToast('Statut → ' + STATUS_LABELS[statut]);
+  } catch(e) { showToast('Erreur : '+e.message); }
+};
+
+function renderAdminTables() {
+  const el = document.getElementById('admin-tables');
+  if (!el) return;
+  let html='';
+  for (let t=1;t<=10;t++) {
+    const tc = clientsCache.filter(c=>c.table===t);
+    html+=`<div class="tbox ${tc.length>0?'occupied':''}">
+      <div class="tbox-num">${t}</div>
+      <div class="tbox-s">${tc.length}/4</div>
+    </div>`;
   }
   el.innerHTML = html;
 }
-function renderAdminPlats(){
-  var el = document.getElementById('admin-plats');
-  if(!el) return;
-  var html='';
-  plats.forEach(function(p){
-    html+='<div class="plat-row">'
-      +'<div class="plat-emoji-admin">'+p.emoji+'</div>'
-      +'<div class="plat-info-admin"><div class="plat-name-admin">'+p.nom+'</div><div class="plat-cat-admin">'+p.cat+'</div></div>'
-      +'<button class="toggle-dispo '+(p.dispo?'tog-on':'tog-off')+'" onclick="toggleDispo('+p.id+')">'+(p.dispo?'Disponible':'Indisponible')+'</button>'
-      +'<button class="del-plat" onclick="delPlat('+p.id+')">🗑</button>'
-      +'</div>';
-  });
-  el.innerHTML = html;
+
+window.addPlat = async () => {
+  const nom = document.getElementById('np-nom').value.trim();
+  const cat = document.getElementById('np-cat').value;
+  const emoji = document.getElementById('np-emoji').value.trim()||'🍽️';
+  const desc = document.getElementById('np-desc').value.trim();
+  if (!nom) { showToast('Entrez un nom de plat'); return; }
+  try {
+    await addDoc(collection(db,'plats'), { nom, cat, emoji, desc, dispo: true, createdAt: serverTimestamp() });
+    document.getElementById('np-nom').value='';
+    document.getElementById('np-emoji').value='';
+    document.getElementById('np-desc').value='';
+    showToast('Plat ajouté !');
+  } catch(e) { showToast('Erreur : '+e.message); }
+};
+
+function renderAdminPlats() {
+  const el = document.getElementById('admin-plats');
+  if (!el) return;
+  if (!platCache.length) { el.innerHTML='<div style="color:#ccc;font-size:13px;padding:12px">Aucun plat.</div>'; return; }
+  el.innerHTML = platCache.map(p=>`
+    <div class="plat-row">
+      <div style="font-size:22px;width:32px;text-align:center">${p.emoji||'🍽️'}</div>
+      <div class="plat-info-a"><div class="plat-name-a">${p.nom}</div><div class="plat-cat-a">${p.cat}</div></div>
+      <button class="${p.dispo?'tog-on':'tog-off'}" onclick="toggleDispo('${p.fbId}',${p.dispo})">${p.dispo?'Disponible':'Indisponible'}</button>
+      <button style="background:none;border:none;color:#c0392b;font-size:16px;cursor:pointer;padding:4px" onclick="delPlat('${p.fbId}')">🗑</button>
+    </div>`).join('');
 }
-function toggleDispo(id){ var p=plats.find(function(x){return x.id===id;}); if(p){p.dispo=!p.dispo; renderAdminPlats(); renderMenu();} }
-function delPlat(id){ plats=plats.filter(function(x){return x.id!==id;}); renderAdminPlats(); renderMenu(); showToast('Plat supprimé'); }
-function addPlat(){
-  var nom=document.getElementById('np-nom').value.trim();
-  var cat=document.getElementById('np-cat').value;
-  var emoji=document.getElementById('np-emoji').value.trim()||'🍽️';
-  var desc=document.getElementById('np-desc').value.trim();
-  if(!nom){showToast('Entrez un nom de plat');return;}
-  plats.push({id:platNextId++,nom:nom,cat:cat,emoji:emoji,desc:desc,dispo:true});
-  document.getElementById('np-nom').value='';
-  document.getElementById('np-emoji').value='';
-  document.getElementById('np-desc').value='';
-  renderAdminPlats(); renderMenu(); showToast('Plat ajouté !');
-}
-function renderAdminClients(){
-  var el = document.getElementById('admin-clients');
-  if(!el) return;
-  var list = Object.values(clients);
-  if(!list.length){el.innerHTML='<div style="color:#ccc;font-size:13px;padding:12px">Aucun client inscrit.</div>';return;}
-  var html='';
-  list.forEach(function(c){
-    var myOrd = orders.filter(function(o){return o.clientId===c.id;}).length;
-    html+='<div class="plat-row">'
-      +'<div style="width:38px;height:38px;border-radius:50%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0">'+c.id.slice(0,2)+'</div>'
-      +'<div class="plat-info-admin"><div class="plat-name-admin">'+c.id+' · N°'+c.num+'</div><div class="plat-cat-admin">Table '+c.table+' · Siège '+c.seat+'</div></div>'
-      +'<span class="badge bs">'+myOrd+' cmd</span>'
-      +'</div>';
-  });
-  el.innerHTML = html;
+
+window.toggleDispo = async (fbId, cur) => {
+  try { await updateDoc(doc(db,'plats',fbId), { dispo: !cur }); }
+  catch(e) { showToast('Erreur : '+e.message); }
+};
+
+window.delPlat = async (fbId) => {
+  try { await deleteDoc(doc(db,'plats',fbId)); showToast('Plat supprimé'); }
+  catch(e) { showToast('Erreur : '+e.message); }
+};
+
+function renderAdminClients() {
+  const el = document.getElementById('admin-clients');
+  if (!el) return;
+  if (!clientsCache.length) { el.innerHTML='<div style="color:#ccc;font-size:13px;padding:12px">Aucun client inscrit.</div>'; return; }
+  el.innerHTML = clientsCache.map(c => {
+    const nb = ordersCache.filter(o=>o.clientId===c.id).length;
+    return `<div class="client-row">
+      <div style="width:38px;height:38px;border-radius:50%;background:#1e3a5f;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:#fff;flex-shrink:0">${c.id.slice(0,2)}</div>
+      <div class="plat-info-a"><div class="plat-name-a">${c.id} · N°${c.num}</div><div class="plat-cat-a">Table ${c.table} · Siège ${c.seat}</div></div>
+      <span style="background:#e8f5ee;color:#2d7a4f;font-size:11px;padding:3px 10px;border-radius:20px;font-weight:600">${nb} cmd</span>
+    </div>`;
+  }).join('');
 }
 
 // ══════════════════════════════════════════
 //  TOAST
 // ══════════════════════════════════════════
-var toastTimer;
-function showToast(msg){
-  var t=document.getElementById('toast');
-  t.textContent=msg;t.classList.add('on');
+let toastTimer;
+window.showToast = (msg) => {
+  const t = document.getElementById('toast');
+  t.textContent=msg; t.classList.add('on');
   clearTimeout(toastTimer);
-  toastTimer=setTimeout(function(){t.classList.remove('on');},2500);
-}
+  toastTimer = setTimeout(()=>t.classList.remove('on'), 2500);
+};
+
+// Init
+showLogin();
 </script>
 </body>
 </html>
